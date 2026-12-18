@@ -1,0 +1,43 @@
+{
+  "name": "Snooker Club Manager",
+  "short_name": "SnookerClub",
+  "description": "Real-time table management, billing & revenue tracking for snooker clubs",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "productivity", "sports"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Tables",
+      "short_name": "Tables",
+      "description": "View table status",
+      "url": "/?tab=tables",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Reports",
+      "short_name": "Reports",
+      "description": "View daily reports",
+      "url": "/?tab=reports",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    }
+  ],
+  "prefer_related_applications": false
+}
